@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+Disallow: /dbmpage/admin.html
+Disallow: /dbmprs/
+Disallow: /dbmqueue2/
+Disallow: /dbm1/
+Disallow: /dbmsatisfaction/
+
+Sitemap: https://www.dbmdental.com/sitemap.xml
